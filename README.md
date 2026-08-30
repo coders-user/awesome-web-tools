@@ -244,6 +244,7 @@
   - **特色**: 多浏览器支持、移动端测试、并行执行
 - **[Puppeteer](https://pptr.dev)** - Chrome DevTools协议
 - **[Selenium](https://www.selenium.dev)** - Web应用测试框架
+- **[Agent QA](https://github.com/vostride/agent-qa)** - 通过CLI或MCP执行自然语言Web应用回归测试，支持执行记忆和UI变化适配
 
 ### 可视化测试
 - **[Storybook](https://storybook.js.org)** - 组件开发环境
